@@ -1,0 +1,31 @@
+{
+  "version": "2a023cadfe38483a9e49d1fe21183915",
+  "gameParts": [
+    "assets/game.unx.part01",
+    "assets/game.unx.part02",
+    "assets/game.unx.part03",
+    "assets/game.unx.part04"
+  ],
+  "bytes": {
+    "butterscotch.wasm": 1901045,
+    "assets/game.unx.part01": 25000000,
+    "assets/game.unx.part02": 25000000,
+    "assets/game.unx.part03": 25000000,
+    "assets/game.unx.part04": 6444448,
+    "assets/options.ini": 105,
+    "assets/icon.png": 5183,
+    "assets/audiogroup1.dat": 25142035,
+    "assets/data.txt": 8585,
+    "assets/local/french.json": 58395,
+    "assets/local/chinese.json": 50458,
+    "assets/local/german.json": 53956,
+    "assets/local/turkish.json": 54119,
+    "assets/local/russian.json": 75531,
+    "assets/local/english.json": 52386,
+    "assets/local/japanese.json": 59419,
+    "assets/local/spanish.json": 54394,
+    "assets/local/korean.json": 58944,
+    "assets/local/thai.json": 92909,
+    "assets/local/portuguese.json": 55433
+  }
+}
